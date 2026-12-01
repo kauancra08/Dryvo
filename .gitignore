@@ -1,32 +1,16 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-userId
-
-### IntelliJ IDEA ###
-.idea
-*.iws
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
 *.iml
+*.iws
 *.ipr
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### Secrets ###
+# Secrets & Environment
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
